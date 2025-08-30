@@ -1,5 +1,11 @@
 # 1. Selected Problem, Proposed Solution, Revenue Model and Value Proposal:
 
+## Selected Problem: 
+
+###Fake/Sensationalism News Prevention
+
+## 
+
 # 2. PAS:
 
 # 3. Context Canvas:
