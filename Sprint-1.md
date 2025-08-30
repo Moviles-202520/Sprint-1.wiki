@@ -7,6 +7,8 @@ The selected problem centers on the challenge of misinformation and sensationali
 This multifaceted problem affects informed democratic participation, creates polarization, compromises individual decision-making processes and attacks public trust in legitimate journalism and institutions. The impact is particularly severe among users who rely primarily on social media and digital platforms for news consumption, as they become vulnerable to manipulation and misinformation that can directly influence their personal choices, political opinions, and social behaviors. In an era where information consumption has direct consequences for individual wellbeing and societal stability, addressing this challenge becomes crucial for maintaining an informed community capable of making reasoned decisions based on factual and reliable information rather than emotionally charged or deliberately misleading content.
 
 
+## 1.2 Proposed Solution:
+
 ## 
 
 # 2. PAS:
