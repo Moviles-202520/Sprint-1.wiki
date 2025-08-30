@@ -9,7 +9,12 @@ This multifaceted problem affects informed democratic participation, creates pol
 
 ## 1.2 Proposed Solution:
 
-## 
+After a procedure of brainstorming, divergence and convergence, as a team we have determined that this problem can be tackled via an open platform that allows users to interact thoughtfully and aid each other in the process of content verification. This is the core of the solution: to build a community of users engaged in pursuing quality information. 
+And it’s very important to note that users will be anonymous: this will avoid them to focus too much on gaining likes for personal reputation, and instead be focused on the quality of the content they post and the comments they give to each other. Posts and comments will still have various ratings and metrics, but they will be anonymous. It works as follows:
+-	Posts, ratings and comments: An user can select some data he has found in any format on other apps (Whatsapp, Instagram, Facebook, SMS, email), and translate it to the format: text + image + url, with the adequate categorization so other users can find it easily. This will then be published on the platform, in a forum site with different categories, and it will be rated by the community on various metrics such as: writing quality, political leaning, sensationalism, AI-generated probability, location of the news, topic of the news. Users can also leave comments (max one per user?).
+-	Notifications and tips: A notification system will provide updates about what the user has posted. A tips sections will inform the user about good practices to build habits of critical evaluation and forming a solid personal criterion. 
+
+-	AI and integration tools: This platform can also provide correspondent Machine Learning tools to help classify and rate the posts, as well as detecting fake text and images. This will provide an extra layer of credibility and trust within the platform. Another idea will be to include an integration with other media platforms to easily navigate between them. However, these AI and integration tools are a longshot that we can’t promise but will try to implement.
 
 # 2. PAS:
 
