@@ -1,6 +1,6 @@
 # 1. Selected Problem, Proposed Solution, Revenue Model and Value Proposal:
 
-## Selected Problem: 
+## 1.1 Selected Problem: 
 
 ## Fake/Sensationalism News Prevention.
 The selected problem centers on the challenge of misinformation and sensationalized content that overwhelms digital platforms, creating barriers for the users who wants to stay accurately informed about global events and critical issues. On a daily basis, users face an unprecedented flood of deceptive content that manifests in multiple forms: artificially generated images, texts and news stories created by AI. They also face emotionally manipulative journalism designed to trigger anger, fear, or outrage rather than provide objective information. It is also important to highlight the existance of automated bots that systematically spread low-quality, misleading, or entirely fabricated content across platforms. There are also fraudulent digital assets including fake emails and malicious URLs that compromise the user safety and information integrity. Finally, and a fundamental gap in information literacy that leaves many users without the critical evaluation skills necessary to distinguish credible sources from unreliable ones.
