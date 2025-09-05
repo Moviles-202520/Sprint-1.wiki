@@ -138,73 +138,73 @@ In order to solve this problem, we can design a platform that can bring the best
 
 What is the month-over-month organic growth rate of the app compared to growth driven by sharing?
 
-_Justification:_ Understanding growth sources helps optimize marketing spend and identify which acquisition channels provide the highest quality users for our news verification platform.
+**_Justification:_** Understanding growth sources helps optimize marketing spend and identify which acquisition channels provide the highest quality users for our news verification platform.
 
 What is the average session duration for users across different device types and operating systems?
 
-_Justification: _Session duration varies significantly across platforms, and this data helps prioritize development resources and optimize the user experience for our primary user devices.
+**_Justification:_** Session duration varies significantly across platforms, and this data helps prioritize development resources and optimize the user experience for our primary user devices.
 
 ## Type 2 - Direct User Experience Improvement:
 
 
 What is the 30-day retention rate for users who both consume and rate content versus those who only consume?
 
-_Justification:_ Active contributors are more valuable to our community-driven verification model, so understanding retention patterns helps design features that convert passive readers into active raters.
+**_Justification:_** Active contributors are more valuable to our community-driven verification model, so understanding retention patterns helps design features that convert passive readers into active raters.
 
 What percentage of users who start writing a comment or rating actually complete and submit it?
 
-_Justification:_ High abandonment rates indicate UX friction points that prevent users from contributing valuable ratings, directly impacting the quality and quantity of our verification data.
+**_Justification:_** High abandonment rates indicate UX friction points that prevent users from contributing valuable ratings, directly impacting the quality and quantity of our verification data.
 
 How does the implementation of category-based filtering features impact session length?
 
-_Justification:_ Category filters help users find relevant content faster, and measuring their impact on engagement helps validate whether personalization features improve user satisfaction.
+**_Justification:_** Category filters help users find relevant content faster, and measuring their impact on engagement helps validate whether personalization features improve user satisfaction.
 
 What is the conversion rate of users who enter the app via a shared article into active users who contribute ratings?
 
-_Justification:_ Shared articles are our primary viral growth mechanism, and converting these visitors into active contributors is crucial for scaling our community-driven verification system.
+**_Justification:_** Shared articles are our primary viral growth mechanism, and converting these visitors into active contributors is crucial for scaling our community-driven verification system.
 
 ## Type 3 - New or Deprecated/Updated Features:
 
 
 What is the correlation between a user's anonymity level and the objectivity of their ratings, and should we implement enhanced privacy features to encourage more objective feedback?
 
-_Justification: _If anonymity increases objectivity, we should prioritize privacy features; if it decreases accountability, we may need identity verification features to maintain rating quality.
+**_Justification:_** If anonymity increases objectivity, we should prioritize privacy features; if it decreases accountability, we may need identity verification features to maintain rating quality.
 
 
 
 Which news categories consistently show the highest level of polarization in user ratings?
 
-_Justification:_ Highly polarized categories may need special moderation features, additional fact-checking resources, or different UI treatments to encourage more balanced discussions.
+**_Justification:_** Highly polarized categories may need special moderation features, additional fact-checking resources, or different UI treatments to encourage more balanced discussions.
 
 Is there a statistically significant difference in the veracity ratings of articles based on their original source?
 
-_Justification:_ If certain sources consistently receive different veracity ratings, we can implement source credibility indicators or warnings to help users make informed reading decisions.
+**_Justification:_** If certain sources consistently receive different veracity ratings, we can implement source credibility indicators or warnings to help users make informed reading decisions.
 
 Should we implement a feature that shows users their personal bias score based on their rating patterns compared to community averages?
 
-_Justification:_ Self-awareness tools could help users recognize their own biases, potentially improving rating quality while providing a unique value proposition that differentiates our app.
+**_Justification:_** Self-awareness tools could help users recognize their own biases, potentially improving rating quality while providing a unique value proposition that differentiates our app.
 
 
 ## Type 4 - Benefits from Data:
 
 What is the distribution of user-assigned ratings for veracity and political bias across different news categories?
 
-_Justification:_ This aggregated data is valuable to media research organizations, journalism schools, and fact-checking organizations who would pay for insights into public perception of news credibility.
+**_Justification:_** This aggregated data is valuable to media research organizations, journalism schools, and fact-checking organizations who would pay for insights into public perception of news credibility.
 
 What is the geographical distribution of users who consistently rate articles as highly polarized, and how can this data be monetized for political research organizations?
 
-_Justification:_ Geographic polarization patterns are valuable to political researchers, campaign strategists, and policy organizations studying regional differences in news perception and political sentiment
+**_Justification:_** Geographic polarization patterns are valuable to political researchers, campaign strategists, and policy organizations studying regional differences in news perception and political sentiment
 
 
 ## Type 5 - Combination of Two or More Types:
 
 How does the distribution of veracity ratings for a single article change over time (e.g., first 24 hours vs. first week)? 
 
-_Justification:_ Early rating patterns help improve real-time content recommendations for users, while the temporal data provides valuable insights to news organizations about how public opinion evolves.
+**_Justification:_** Early rating patterns help improve real-time content recommendations for users, while the temporal data provides valuable insights to news organizations about how public opinion evolves.
 
 How does user engagement (session length and completion rates) correlate with the accuracy of their veracity ratings, and can we use this to improve both user experience and data quality?
 
-_Justification: _Understanding the relationship between engagement and rating accuracy helps us identify high-quality contributors for UI optimization, while potentially developing engagement-based weighting systems for more accurate crowd-sourced verification.
+**_Justification:_** Understanding the relationship between engagement and rating accuracy helps us identify high-quality contributors for UI optimization, while potentially developing engagement-based weighting systems for more accurate crowd-sourced verification.
 
 # VD Map
 # Functional scenarios
