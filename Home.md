@@ -90,6 +90,17 @@ In order to solve this problem, we can design a platform that can bring the best
 
 
 # Personas
+
+## 1
+
+<img width="1521" height="1636" alt="Persona 1 drawio" src="https://github.com/user-attachments/assets/26ecda57-86ae-45bd-8d22-d39fece5c4ac" />
+
+## 2
+
+
+<img width="1521" height="1636" alt="Persona 2" src="https://github.com/user-attachments/assets/4901fd31-b9e3-4795-900c-acee55703690" />
+
+
 # Empathy maps
 # Business questions
 ## type 1
