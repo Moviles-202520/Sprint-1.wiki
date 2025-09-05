@@ -101,6 +101,11 @@ In order to solve this problem, we can design a platform that can bring the best
 
 <img width="1521" height="1636" alt="Persona 2" src="https://github.com/user-attachments/assets/4901fd31-b9e3-4795-900c-acee55703690" />
 
+## Analytics Persona
+
+
+<img width="1521" height="1636" alt="Analytics Persona" src="https://github.com/user-attachments/assets/7a10501d-4cc2-4453-9a45-48926650f788" />
+
 
 # Empathy maps
 # Business questions
