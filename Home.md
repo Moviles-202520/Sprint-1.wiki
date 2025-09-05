@@ -239,6 +239,7 @@ The mobile app is uploading data to the remote server (a review)
 The user enters a zone of poor connection or power could be cut from the internet devices. Or a sudden internet outage. 
 ### System reaction 
 The app notifies the user about the poor or no internet connection and saves the review of the user in a local draft. After the internet connection resumes the drafted is send to the server and deleted from the local storage were it was safed
+
 ## 2
 ### Scenario Name
 Night or dark enviroment Reads 
@@ -250,48 +251,56 @@ The mobile app is running normally and it detects that the light from the enviro
 The user has entered a dark room or night has fallen and he does not have a light source nearby
 ### System reaction
 As the app detects that the dark environment, it will activate a blue light filter, if the cellphone does not allow this action directly from the app. The app will suggest to turn it on.
+
 ## 3
-### Scenario Name
-### Quality Atributes
-### App status and context
-### Changes in the context
-### System reaction
+Scenario Name: High volume of simultaneous rating submissions
+Quality Attributes: Performance, scalability
+App status and context: The mobile app is running normally and multiple users are simultaneously submitting ratings for a trending news article
+Changes in the context: A breaking news event causes thousands of users to access and rate the same article within a short time window, creating a spike in server load
+System reaction: The app implements a queuing system for rating submissions, shows users a progress indicator while their rating is being processed, and temporarily caches ratings locally if server response time exceeds 3 seconds. Users receive confirmation once their rating is successfully submitted.
+
 ## 4
-### Scenario Name
-### Quality Atributes
-### App status and context
-### Changes in the context
-### System reaction
+Scenario Name: Detection of suspicious rating patterns
+Quality Attributes: Security, data integrity
+App status and context: The mobile app is collecting user ratings for articles and monitoring rating patterns in real-time
+Changes in the context: The system detects multiple accounts submitting identical ratings in rapid succession or unusual voting patterns that suggest bot activity or coordinated manipulation
+System reaction: The app flags suspicious accounts for review, temporarily holds their ratings from influencing public scores, sends alerts to moderators, and requires additional verification (like CAPTCHA) for flagged users before allowing future rating submissions.
+
 ## 5
 ### Scenario Name
 ### Quality Atributes
 ### App status and context
 ### Changes in the context
 ### System reaction
+
 ## 6
 ### Scenario Name
 ### Quality Atributes
 ### App status and context
 ### Changes in the context
 ### System reaction
+
 ## 7
 ### Scenario Name
 ### Quality Atributes
 ### App status and context
 ### Changes in the context
 ### System reaction
+
 ## 8
 ### Scenario Name
 ### Quality Atributes
 ### App status and context
 ### Changes in the context
 ### System reaction
+
 ## 9
 ### Scenario Name
 ### Quality Atributes
 ### App status and context
 ### Changes in the context
 ### System reaction
+
 ## 10
 ### Scenario Name
 ### Quality Atributes
