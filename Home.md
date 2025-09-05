@@ -112,7 +112,9 @@ In order to solve this problem, we can design a platform that can bring the best
 # VD Map
 # Functional scenarios
 ## 1
+As a user after i had logged in. What i would like to see are the latest news with the best ranking by the users, this is to avoid those news that are intended to manipulate my opinion. The news that are neutral and fair should be easy to find. 
 ## 2
+As a user if i am in the homepage. The app should allow to search the news by different filters including: Topic (politics, sports, entertainment), Events, Minimum score (Trustfulness, Truthfulness, Ideology present). So that my navigation of news can be more efficient. 
 ## 3
 ## 4
 ## 5
