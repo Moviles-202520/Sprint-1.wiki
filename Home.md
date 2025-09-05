@@ -127,16 +127,26 @@ As a user if i am in the homepage. The app should allow to search the news by di
 # QS Quality scenarios
 ## 1
 ### Scenario Name
+Loss of connection while writing a review
 ### Quality Atributes
-### App status and context
-### Changes in the context
-### System reaction
+connectivity, resilience
+### App status and context 
+The mobile app is uploading data to the remote server (a review)
+### Changes in the context 
+The user enters a zone of poor connection or power could be cut from the internet devices. Or a sudden internet outage. 
+### System reaction 
+The app notifies the user about the poor or no internet connection and saves the review of the user in a local draft. After the internet connection resumes the drafted is send to the server and deleted from the local storage were it was safed
 ## 2
 ### Scenario Name
+Night or dark enviroment Reads 
 ### Quality Atributes
+GUI responsiveness
 ### App status and context
+The mobile app is running normally and it detects that the light from the environment is very low or below normal levels.
 ### Changes in the context
+The user has entered a dark room or night has fallen and he does not have a light source nearby
 ### System reaction
+As the app detects that the dark environment, it will activate a blue light filter, if the cellphone does not allow this action directly from the app. The app will suggest to turn it on.
 ## 3
 ### Scenario Name
 ### Quality Atributes
