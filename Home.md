@@ -133,7 +133,12 @@ In order to solve this problem, we can design a platform that can bring the best
 
 
 # Business questions
-## type 1
+
+## Type 1 - App's Telemetry:
+
+What is the month-over-month organic growth rate of the app compared to growth driven by sharing?
+
+
 ## type 2
 ## type 3
 ## type 4
