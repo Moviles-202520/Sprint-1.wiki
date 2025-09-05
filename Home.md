@@ -138,11 +138,45 @@ In order to solve this problem, we can design a platform that can bring the best
 
 What is the month-over-month organic growth rate of the app compared to growth driven by sharing?
 
+What is the average session duration for users across different device types and operating systems?
 
-## type 2
-## type 3
-## type 4
-## type 5
+
+## Type 2 - Direct User Experience Improvement:
+
+
+What is the 30-day retention rate for users who both consume and rate content versus those who only consume?
+
+What percentage of users who start writing a comment or rating actually complete and submit it?
+
+How does the implementation of category-based filtering features impact session length?
+
+What is the conversion rate of users who enter the app via a shared article into active users who contribute ratings?
+
+## Type 3 - New or Deprecated/Updated Features:
+
+
+What is the correlation between a user's anonymity and the objectivity of their ratings?
+
+Which news categories consistently show the highest level of polarization in user ratings?
+
+Is there a statistically significant difference in the veracity ratings of articles based on their original source?
+
+Should we implement a feature that shows users their personal bias score based on their rating patterns compared to community averages?
+
+
+## Type 4 - Benefits from Data:
+
+What is the distribution of user-assigned ratings for veracity and political bias across different news categories?
+
+What is the geographical distribution of users who consistently rate articles as highly polarized, and how can this data be monetized for political research organizations?
+
+
+## Type 5 - Combination of Two or More Types:
+
+How does the distribution of veracity ratings for a single article change over time (e.g., first 24 hours vs. first week)?
+
+How does user engagement (session length and completion rates) correlate with the accuracy of their veracity ratings, and can we use this to improve both user experience and data quality?
+
 # VD Map
 # Functional scenarios
 ## 1
