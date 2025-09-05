@@ -253,27 +253,27 @@ The user has entered a dark room or night has fallen and he does not have a ligh
 As the app detects that the dark environment, it will activate a blue light filter, if the cellphone does not allow this action directly from the app. The app will suggest to turn it on.
 
 ## 3
-###Scenario Name:
+### Scenario Name:
 High volume of simultaneous rating submissions
-###Quality Attributes: 
+### Quality Attributes: 
 Performance, scalability
-###App status and context: 
+### App status and context: 
 The mobile app is running normally and multiple users are simultaneously submitting ratings for a trending news article
-###Changes in the context: 
+### Changes in the context: 
 A breaking news event causes thousands of users to access and rate the same article within a short time window, creating a spike in server load
-###System reaction: 
+### System reaction: 
 The app implements a queuing system for rating submissions, shows users a progress indicator while their rating is being processed, and temporarily caches ratings locally if server response time exceeds 3 seconds. Users receive confirmation once their rating is successfully submitted.
 
 ## 4
-###Scenario Name: 
+### Scenario Name: 
 Detection of suspicious rating patterns
-###Quality Attributes: 
+### Quality Attributes: 
 Security, data integrity
-###App status and context: 
+### App status and context: 
 The mobile app is collecting user ratings for articles and monitoring rating patterns in real-time
-###Changes in the context: 
+### Changes in the context: 
 The system detects multiple accounts submitting identical ratings in rapid succession or unusual voting patterns that suggest bot activity or coordinated manipulation
-###System reaction: 
+### System reaction: 
 The app flags suspicious accounts for review, temporarily holds their ratings from influencing public scores, sends alerts to moderators, and requires additional verification (like CAPTCHA) for flagged users before allowing future rating submissions.
 
 ## 5
