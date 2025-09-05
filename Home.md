@@ -14,9 +14,76 @@ As an application that depends strongly from the interaction of its users, that 
 Analytics refers to the data stored in our back-end. In the back-end the team will have stored data about various newspapers and information regarding their articles, their journalists, and a deep knowledge of what the users think of the newspaper. This information is valuable to the newspapers, as this can be the key to knowing the reason behind the low ratings. Or this analytics can uncover a hidden interest from the users that the newspapers have failed to see. Because something crucial for every webpage/application is feedback. And the more feedback you can get from your users the better you can make the app. We as a team would sell the analytics that we made of our back-end (not the data collected, the information we generate with analytics). So that news-papers can adjust to this information and really make the information they provide of better quality. 
 # PAS
 ## 1
-### Problem 
-### Alternative
-### Solution
+### Problems: 
+The information given to the reader varies depending on the newspaper he is reading. Leading to misinformation or favoritism. 
+### Alternatives: 
+The reader searches for various articles one by one, in each article the reader tries to reveal the pieces of misinformation present on the article or the level of favoritism. Which makes the reader read articles the reader wished to not have read, losing time.
+### Solutions: 
+Having an unified place where the reader can consult all the articles at once that cover certain event. With each article being ranked by favoritism and misinformation. So that the reader does not have to read all the articles.
+## 2
+### Problems: 
+The visibility of the news does not depend on what news paper is the "best" or the more "neutral" less emotionally driven. The news that are more easy to find are, are the ones with more clicks which in most of the times are not the "best".
+### Alternatives:
+The user has to search and dig through the internet past the click-baits, searching for an article that really has the intention to inform. This process takes time and can be tedious from time to time.
+### Solutions: 
+Having a visibility system that rewards the news that are better ranked by the users. Better ranked with the metrics our app defines. This metrics include: the amount of misinformation, the amount of favoritism present in the article
+## 3
+### Problems:
+Users often fall into echo chambers where they only consume news that confirms their existing beliefs, leading to increased polarization and a narrow understanding of complex issues. Social media algorithms and personalized news feeds reinforce these biases rather than challenging them.
+### Alternatives:
+Users must consciously seek out opposing viewpoints by manually searching for articles from different political perspectives, which requires significant effort and media literacy skills that many people lack. This process is time-consuming and many users simply avoid it, preferring the comfort of information that aligns with their worldview.
+### Solutions:
+Implementing a balanced exposure system that presents users with articles covering the same topic from different political perspectives, clearly labelled with bias ratings. The app would encourage users to read multiple viewpoints by showing how their perspective broadens with each additional source, gamifying the process of consuming diverse information.
+## 4
+### Problems:
+The current news consumption model rewards emotional manipulation over factual reporting. Articles designed to trigger strong emotional responses (like anger, fear or rage) receive more engagement, clicks, and shares, creating a feedback loop where publishers prioritize sensationalism over accuracy and nuanced reporting.
+### Alternatives:
+Readers must develop strong critical thinking skills to identify emotionally manipulative content and actively seek out more measured, fact-based reporting. This requires training in media literacy and the discipline to choose less engaging but more informative content, which goes against natural human tendencies to consume emotionally stimulating information.
+### Solutions:
+Creating a community-driven rating system where users can flag articles as "emotion-driven" versus "informative," with clear metrics and examples. Articles with high emotional manipulation scores would be clearly labeled, and the app would promote content that successfully informs without relying on emotional triggers, rewarding quality journalism through better visibility.
+## 5
+### Problems:
+Many users lack the time, energy, or media literacy to thoroughly verify the credibility of every news article or social media post they encounter. This leads to the unintentional sharing of misinformation, further propagating false narratives.
+### Alternatives:
+Users can manually fact-check each article using external fact-checking websites or cross-referencing multiple sources. However, this process is time-consuming, requires knowledge of reliable sources, and is often skipped due to the rapid pace of information consumption on social media.
+### Solutions:
+Develop an in-app, one-click fact-checking feature that provides users with a credibility score and key points of contention based on crowd-sourced ratings and verified external sources. This allows for quick assessment without disrupting the user's browsing flow.
+## 6
+### Problems:
+News articles and social media posts often use emotionally charged or polarized language to influence readers, making it difficult to discern factual information from opinion or manipulation.
+### Alternatives:
+Readers must critically analyze the language, tone, and sourcing of each article themselves—a skill that requires training and conscious effort. Many users may not possess these analytical skills or may not invest the time required.
+### Solutions:
+Integrate an AI-driven language analysis tool that detects emotionally charged language, polarization, and potential bias in articles. Display clear indicators (e.g., “High Emotional Language,” “Strong Political Bias”) to help users quickly assess the tone and objectivity of the content.
+## 7
+### Problems:
+Readers are often exposed to sensationalist headlines designed to attract clicks, making it hard to know whether the news is trustworthy or exaggerated. This causes misinformation and reduces trust in journalism.
+### Alternatives:
+Manually searching multiple sources to compare coverage of the same story and relying on fact-checking websites, which usually cover only a small fraction of circulating news.
+### Solutions: 
+Provide an AI-powered mobile app that automatically evaluates whether a headline or article is sensationalist, giving a simple credibility/sensationalism score.
+## 8
+### Problems:
+Researchers and editors struggle to identify large-scale patterns of sensationalism in media outlets. Manually analyzing headlines and content is time-consuming and lacks methodological consistency.
+### Alternatives:
+Hiring research assistants to code and classify news articles manually, using generic sentiment analysis tools, which are not tailored to detect journalistic sensationalism
+### Solutions:
+Develop an analytics dashboard that aggregates results from the sensationalism detection AI, allowing filtering by outlet, time period, or topic. Include exportable reports for academic, editorial, or policy use
+## 9
+### Problems: 
+People can feel overwhelmed by too many news sources and can't tell the true from the false. This is the result from giving open access to internet sharing without placing emphasis on filters that improve the quality and pertinence of content, and thus the hierarchy of online content then relies only on the subjective perception and cheap likes of the multitude of users of the website, who would make a post ascend without much forethought or careful consideration.  
+### Alternatives: 
+A good alternative to this problem is for people to access only websites of organizations with verified track records, such as El Tiempo, el Espectador, RCN, Caracol, in the country of Colombia. This ensures that the content people consume is filtered beforehand by a professional circle of editors and supervisors whose job is to guarantee quality content for users. 
+### Solutions: 
+A good solution could be to implement a system that links each media posts with its respective entries in the reputable organizations' websites. This could be done with a plugin for social media apps, or as a separate app where people can post only content verified by external organizations, and from there every person will know for real the people who are behind the content they're consuming, for good or bad purposes.
+## 10
+### Problems:
+Although users have access to a constant stream of information from various platforms, they can often feel lost on what is currently going on in their countries and surroundings. They often leave these virtual places feeling uninformed about global events, and unprepared about local ones, which are important when making important decisions in their lives. This is the result of low quality posts that don't really show the reality of what is going on.
+### Alternatives: 
+When faced with this problem, the user decides to rely only on information from personal circles such as family members or close friend groups, who use word of mouth in order to be informed about their surroundings. This is very good for getting reliable information backed by multiple people. However, the good thing about online information is that sometimes you can get easy access and high quality information backed by international groups of experts. This is the kind of content the user wants to focus on.
+### Solutions:
+In order to solve this problem, we can design a platform that can bring the best of both worlds: a real, user-verified community to interact, sharing information relevant to other users; and thoughtful ratings and comments that can help improve the quality of the content we consume, as if it was done by a group of experts, supported by AI tools. This will help the user interact with real people and know if the content they are consuming is worth their attention or not. 
+
 # Context Canvas
 <img width="2398" height="1265" alt="Contextcanvasfinal drawio" src="https://github.com/user-attachments/assets/6af5af49-6910-4832-8566-ca4585147e93" />
 
