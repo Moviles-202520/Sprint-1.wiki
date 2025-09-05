@@ -85,9 +85,10 @@ When faced with this problem, the user decides to rely only on information from 
 In order to solve this problem, we can design a platform that can bring the best of both worlds: a real, user-verified community to interact, sharing information relevant to other users; and thoughtful ratings and comments that can help improve the quality of the content we consume, as if it was done by a group of experts, supported by AI tools. This will help the user interact with real people and know if the content they are consuming is worth their attention or not. 
 
 # Context Canvas
-<img width="2398" height="1265" alt="Contextcanvasfinal drawio" src="https://github.com/user-attachments/assets/6af5af49-6910-4832-8566-ca4585147e93" />
 
 
+
+<img width="2398" height="1265" alt="Contextcanvasfinal drawio" src="https://github.com/user-attachments/assets/1053093c-bb8d-41ec-bd6a-6f3381e19c4f" />
 
 # Personas
 
