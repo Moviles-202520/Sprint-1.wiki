@@ -11,6 +11,10 @@ Welcome to the Sprint-1 group 11 wiki!
 ### Alternative
 ### Solution
 # Context Canvas
+<img width="2398" height="1265" alt="Contextcanvasfinal drawio" src="https://github.com/user-attachments/assets/6af5af49-6910-4832-8566-ca4585147e93" />
+
+
+
 # Personas
 # Empathy maps
 # Business questions
