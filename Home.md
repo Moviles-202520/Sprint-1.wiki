@@ -108,6 +108,30 @@ In order to solve this problem, we can design a platform that can bring the best
 
 
 # Empathy maps
+
+## 1
+
+<img width="608" height="732" alt="Empathy map JB" src="https://github.com/user-attachments/assets/b1ce958a-9554-423d-89d5-a2590d3f6ffc" />
+
+## 2
+
+<img width="697" height="807" alt="Empathy map F" src="https://github.com/user-attachments/assets/d9d6d024-76ba-4de2-ba13-e6cb83203f5b" />
+
+## 3
+
+<img width="615" height="835" alt="Empathy map SR" src="https://github.com/user-attachments/assets/ad035f5d-3075-4f74-8623-93b01356b029" />
+
+## 4
+
+<img width="3128" height="4360" alt="Empathy map M" src="https://github.com/user-attachments/assets/9c3fab1d-b7cd-497e-bd1a-3692b3083c05" />
+
+## 5
+
+![Empathy map TB](https://github.com/user-attachments/assets/c4bcdb7a-ccf7-49da-9d39-63511370048d)
+
+
+
+
 # Business questions
 ## type 1
 ## type 2
