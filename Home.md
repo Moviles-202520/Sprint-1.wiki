@@ -209,11 +209,17 @@ How does user engagement (session length and completion rates) correlate with th
 # VD Map
 # Functional scenarios
 ## 1
-As a user after i had logged in. What i would like to see are the latest news with the best ranking by the users, this is to avoid those news that are intended to manipulate my opinion. The news that are neutral and fair should be easy to find. 
+As a user after I had logged in. What I would like to see are the latest news with the best ranking by the users, this is to avoid those news that are intended to manipulate my opinion. The news that are neutral and fair should be easy to find. 
+
 ## 2
-As a user if i am in the homepage. The app should allow to search the news by different filters including: Topic (politics, sports, entertainment), Events, Minimum score (Trustfulness, Truthfulness, Ideology present). So that my navigation of news can be more efficient. 
+As a user if I am in the homepage. The app should allow to search the news by different filters including: Topic (politics, sports, entertainment), Events, Minimum score (Trustfulness, Truthfulness, Ideology present). So that my navigation of news can be more efficient. 
+
 ## 3
+As a user when I'm reading a news article, I would like to see a clear summary of community ratings (trustfulness, bias, total ratings) so that I can quickly assess the article's credibility before reading.
+
 ## 4
+As a user after I finish rating an article, the app should show me how my rating compares to others and suggest similar high-quality articles so that I discover relevant content and stay engaged with the rating system.
+
 ## 5
 ## 6
 ## 7
