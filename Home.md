@@ -106,7 +106,7 @@ In order to solve this problem, we can design a platform that can bring the best
 ## Analytics Persona
 
 
-<img width="1521" height="1636" alt="Analytics Persona" src="https://github.com/user-attachments/assets/7a10501d-4cc2-4453-9a45-48926650f788" />
+<img width="1521" height="1636" alt="Analytics Persona" src="https://github.com/I-Bonnett-I/Imagenes/blob/main/PersonaA.png" />
 
 
 # Empathy maps
