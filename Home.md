@@ -88,7 +88,7 @@ In order to solve this problem, we can design a platform that can bring the best
 
 
 
-<img width="2398" height="1265" alt="Contextcanvasfinal drawio" src="https://github.com/user-attachments/assets/1053093c-bb8d-41ec-bd6a-6f3381e19c4f" />
+<img width="1521" alt="Contextcanvasfinal drawio" src="https://github.com/user-attachments/assets/1053093c-bb8d-41ec-bd6a-6f3381e19c4f" />
 
 # Personas
 
@@ -127,11 +127,6 @@ In order to solve this problem, we can design a platform that can bring the best
 
 ## 5
 <img width="615"  alt="Empathy map TB" src="https://github.com/user-attachments/assets/c4bcdb7a-ccf7-49da-9d39-63511370048d" />
-
-![Empathy map TB](https://github.com/user-attachments/assets/c4bcdb7a-ccf7-49da-9d39-63511370048d)
-
-
-
 
 # Business questions
 
