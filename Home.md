@@ -221,9 +221,17 @@ As a user when I'm reading a news article, I would like to see a clear summary o
 As a user after I finish rating an article, the app should show me how my rating compares to others and suggest similar high-quality articles so that I discover relevant content and stay engaged with the rating system.
 
 ## 5
+As a user when I want to share an interesting article with friends who don't use the app, I would like to generate a summary card with key credibility metrics that can be shared via other platforms, so that I can spread verified information without requiring others to install the app first.
+
 ## 6
+As a user who frequently checks specific topics, I would like to save my preferred filter combinations and sorting preferences, so that the app automatically applies them each time I open it, creating a personalized news dashboard.
+
 ## 7
+As a user encountering a potentially misleading article, I would like to quickly see similar articles from different perspectives on the same topic, so that I can compare coverage and identify potential biases or inconsistencies.
+
 ## 8
+As a user concerned about my privacy, I would like to clearly understand what personal data is collected and how my anonymous ratings are used, so that I can feel confident participating in the community without compromising my personal information.
+
 ## 9
 ## 10
 
@@ -277,32 +285,53 @@ The system detects multiple accounts submitting identical ratings in rapid succe
 The app flags suspicious accounts for review, temporarily holds their ratings from influencing public scores, sends alerts to moderators, and requires additional verification (like CAPTCHA) for flagged users before allowing future rating submissions.
 
 ## 5
-### Scenario Name
-### Quality Atributes
-### App status and context
-### Changes in the context
-### System reaction
+### Scenario Name:
+Battery optimization during extended browsing sessions
+### Quality Atributes:
+Performance, efficiency
+### App status and context:
+The mobile app is running with user actively scrolling through news feed and reading articles
+### Changes in the context:
+User engages in prolonged reading session (30+ minutes), potentially draining battery life
+### System reaction:
+The app automatically optimizes background processes, reduces animation intensity, and implements efficient caching strategies to minimize battery consumption while maintaining smooth user experience.
 
 ## 6
-### Scenario Name
-### Quality Atributes
-### App status and context
-### Changes in the context
-### System reaction
+### Scenario Name:
+Cross-platform synchronization of user preferences
+### Quality Atributes:
+Interoperability, data consistency
+### App status and context:
+User switches between mobile app and web version on different devices
+### Changes in the context:
+User makes changes to filters, saved articles, or preferences on one device while another session is active
+### System reaction:
+The app implements real-time synchronization across platforms, resolves conflicts through timestamp prioritization, and ensures all devices reflect updated preferences within 15 seconds of changes.
 
 ## 7
-### Scenario Name
-### Quality Atributes
-### App status and context
-### Changes in the context
-### System reaction
+### Scenario Name:
+Accessibility support for visually impaired users
+### Quality Atributes:
+Usability, accessibility
+### App status and context:
+App is running with screen reader functionality activated
+### Changes in the context:
+User navigates through article ratings and credibility metrics using accessibility tools
+### System reaction:
+The app provides comprehensive audio descriptions of credibility scores, reading order prioritizes key metrics, and all interactive elements are properly labeled for screen reader compatibility.
 
 ## 8
-### Scenario Name
-### Quality Atributes
-### App status and context
-### Changes in the context
-### System reaction
+### Scenario Name:
+Geographic content restriction compliance
+### Quality Atributes:
+Compliance, security
+### App status and context:
+App is serving content to users across different regions with varying content regulations
+### Changes in the context:
+User travels to a region with different media content laws or access restrictions
+### System reaction:
+The app automatically detects geographic location, filters content according to local regulations, and clearly notifies users about any restricted content with explanations based on regional compliance requirements.
+
 
 ## 9
 ### Scenario Name
