@@ -123,9 +123,10 @@ In order to solve this problem, we can design a platform that can bring the best
 
 ## 4
 
-<img width="3128" height="4360" alt="Empathy map M" src="https://github.com/user-attachments/assets/9c3fab1d-b7cd-497e-bd1a-3692b3083c05" />
+<img width="615"  alt="Empathy map M" src="https://github.com/user-attachments/assets/9c3fab1d-b7cd-497e-bd1a-3692b3083c05" />
 
 ## 5
+<img width="615"  alt="Empathy map TB" src="https://github.com/user-attachments/assets/c4bcdb7a-ccf7-49da-9d39-63511370048d" />
 
 ![Empathy map TB](https://github.com/user-attachments/assets/c4bcdb7a-ccf7-49da-9d39-63511370048d)
 
@@ -207,6 +208,10 @@ How does user engagement (session length and completion rates) correlate with th
 **_Justification:_** Understanding the relationship between engagement and rating accuracy helps us identify high-quality contributors for UI optimization, while potentially developing engagement-based weighting systems for more accurate crowd-sourced verification.
 
 # VD Map
+
+
+
+
 # Functional scenarios
 ## 1
 As a user after I had logged in. What I would like to see are the latest news with the best ranking by the users, this is to avoid those news that are intended to manipulate my opinion. The news that are neutral and fair should be easy to find. 
@@ -233,7 +238,10 @@ As a user encountering a potentially misleading article, I would like to quickly
 As a user concerned about my privacy, I would like to clearly understand what personal data is collected and how my anonymous ratings are used, so that I can feel confident participating in the community without compromising my personal information.
 
 ## 9
+As a user who follows latest news, I would like to receive real-time notifications about important events in my chosen topics (e.g., politics, science, sports), so that I can stay updated immediately without needing to constantly check the app.
+
 ## 10
+As a user interested in transparency, I would like to see a clear “source chain” for each article (original publisher, fact-check references, related sources), so that I can easily trace where the information originated and evaluate its credibility.
 
 # QS Quality scenarios
 ## 1
@@ -332,19 +340,26 @@ User travels to a region with different media content laws or access restriction
 ### System reaction:
 The app automatically detects geographic location, filters content according to local regulations, and clearly notifies users about any restricted content with explanations based on regional compliance requirements.
 
-
 ## 9
 ### Scenario Name
-### Quality Atributes
+Offline reading mode
+### Quality Attributes
+Usability, resilience
 ### App status and context
+User is browsing articles in the app with a stable connection.
 ### Changes in the context
+The user enters an area with no internet connection (e.g., subway, airplane).
 ### System reaction
+The app allows pre-downloading of recent or bookmarked articles, stores them securely in local storage, and provides offline access with cached credibility scores. Once reconnected, the app syncs new ratings and updates articles seamlessly.
 
-## 10
+## 10 
 ### Scenario Name
-### Quality Atributes
+Data protection in case of device theft
+### Quality Attributes
+Security, privacy
 ### App status and context
+The app is installed on a mobile device where the user is logged in.
 ### Changes in the context
+The mobile device is lost or stolen, and someone attempts to access the app without proper credentials.
 ### System reaction
-
-
+The app enforces automatic session expiration after prolonged inactivity, requires re-authentication (PIN, biometrics, or 2FA) before granting access, and offers the option for the user to remotely revoke the session from another device.
