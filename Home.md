@@ -204,8 +204,32 @@ How does user engagement (session length and completion rates) correlate with th
 
 # VD Map
 
+<img width="2034" height="2419" alt="VD Map MS4 drawio" src="https://github.com/user-attachments/assets/a27a0786-d772-4272-95a4-f80ec806f44b" />
 
+Now, for a better understanding, here's the list of all the connections between de BQ and the rest of the elements:
 
+### Type 1:
+[Q1: month-over-month organic growth] → [Growth Comparison Line Chart] → [Monthly Growth Rate Calculator] → [User Registration DB] + [App Analytics DB]
+[Q2: average session duration] → [Session Duration Comparison Chart] → [User Engagement Analyzer] → [User Session & Interaction DB]
+
+### Type 2:
+[Q3: 30-day retention rate] → [Personalized Retention Dashboard] → [User Conversion & Retention Engine] → [User Activity DB] + [User Registration DB]
+[Q4: completion percentage] → [Completion Encouragement Prompt] → [User Engagement Analyzer] → [User Session & Interaction DB]
+[Q5: category filtering impact] → [Session Improvement Message] → [User Engagement Analyzer] → [User Session & Interaction DB]
+[Q6: conversion rate shared users] → [Conversion Progress Indicator] → [User Conversion & Retention Engine] → [User Registration DB] + [User Activity DB] + [App Analytics DB]
+
+### Type 3:
+[Q7: anonymity correlation] → [Correlation Scatter Plot] → [Statistical Analysis Engine] → [User Profile DB] + [Ratings DB] + [Content Verification DB]
+[Q8: polarization by categories] → [Polarization Ranking Bar Chart] → [Polarization Index Calculator] → [Articles DB] + [Ratings DB] + [Category Classification DB]
+[Q9: veracity by source] → [Statistical Significance Report] → [Statistical Analysis Engine] → [Articles DB] + [Ratings DB] + [Source Credibility DB]
+[Q10: personal bias score feature] → [Personal Bias Score Dashboard] → [Statistical Analysis Engine] → [User Profile DB] + [Ratings DB]
+### Type 4:
+[Q11: rating distributions] → [Multi-dimensional Distribution Heat Map] → [Rating Analytics Engine] → [Ratings DB] + [Articles DB] + [Category Classification DB]
+[Q12: geographical polarization] → [Geographic Polarization Heat Map] → [User Segmentation Engine] + [Polarization Index Calculator] → [User Profile DB] + [Ratings DB]
+
+### Type 5:
+[Q13: rating evolution over time] → [Time-series Rating Evolution Chart] → [Rating Analytics Engine] → [Ratings DB] + [Articles DB] + [User Activity DB]
+[Q14: engagement-accuracy correlation] → [Engagement-Accuracy Correlation Dashboard] → [User Engagement Analyzer] + [Statistical Analysis Engine] → [User Session & Interaction DB] + [Ratings DB] + [User Activity DB]
 
 # Functional scenarios
 ## 1
