@@ -386,3 +386,8 @@ The app is installed on a mobile device where the user is logged in.
 The mobile device is lost or stolen, and someone attempts to access the app without proper credentials.
 ### System reaction
 The app enforces automatic session expiration after prolonged inactivity, requires re-authentication (PIN, biometrics, or 2FA) before granting access, and offers the option for the user to remotely revoke the session from another device.
+
+# ETHICS VIDEO:
+
+https://github.com/user-attachments/assets/3da2c445-526f-49c2-a78c-806caff0c281
+
